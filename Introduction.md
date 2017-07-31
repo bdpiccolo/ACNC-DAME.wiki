@@ -1,5 +1,3 @@
-# Introduction
-
 Dynamic Assessment of Microbial Ecology (DAME) is an open source platform that uses the R environment to perform microbial ecology data analyses. It is specifically designed to work directly with output files from [QIIME 1](http://qiime.org/) with as minimal file processing as possible.
 
 The current release (v0.1.3) assesses α-Diversity and β-Diversity measurements, and differential expression analyses of count data. DAME requires the .BIOM file from QIIME and a .CSV file containing the .BIOM sample labels and metadata (experimental grouping data) associated with each sample. This app utilizes the Shiny framework to allow dynamic and real-time interaction with virtually all aspects of the data workflow. Where possible, table and graphic outputs utilize [D3](https://github.com/d3/d3) for a fully interactive experience.

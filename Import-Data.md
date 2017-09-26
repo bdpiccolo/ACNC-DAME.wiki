@@ -1,3 +1,5 @@
+# Importing Data
+
 The Import Data tab has several functions beyond uploading the necessary files to run DAME. It can be considered the core of DAME and establishes the data used in the analysis tabs (α-Diversity, β -Diversity, and Differential-Abundance).  
 
 Importation of the BIOM file is handled by the read_biom() function from the [biomformat](https://www.bioconductor.org/packages/release/bioc/html/biomformat.html) package, and converted to a phyloseq object using the [phyloseq package](https://joey711.github.io/phyloseq/index.html).
